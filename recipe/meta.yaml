@@ -17,7 +17,6 @@ build:
 requirements:
     build:
         - {{ compiler('cxx') }}
-        - {{ compiler('fortran') }}
         - {{ stdlib("c") }}
         - scons
         - cmake
@@ -35,8 +34,7 @@ requirements:
         - matplotlib-base
         - hdf5
         - libopenblas  # [unix]
-        - llvm-openmp  # [unix]
-        - openmp  # [win]
+        - llvm-openmp
         - scipy
         - sympy
         - libumfpack
@@ -45,8 +43,7 @@ requirements:
     run:
         - python
         - matplotlib-base
-        - llvm-openmp  # [unix]
-        - openmp  # [win]
+        - llvm-openmp
         - hdf5
         - scipy
         - sympy
